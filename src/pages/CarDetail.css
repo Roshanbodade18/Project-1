@@ -1,0 +1,398 @@
+.car-detail-page {
+    padding-top: calc(var(--navbar-height) + 1.5rem);
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-xl);
+}
+
+.breadcrumb a {
+    color: var(--color-accent);
+    transition: opacity var(--transition-fast);
+}
+
+.breadcrumb a:hover {
+    opacity: 0.7;
+}
+
+.car-detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: var(--space-2xl);
+    align-items: start;
+}
+
+/* Gallery */
+.gallery {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    margin-bottom: var(--space-xl);
+}
+
+.gallery__main {
+    position: relative;
+    height: 420px;
+    overflow: hidden;
+}
+
+.gallery__main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.gallery__main:hover .gallery__main-img {
+    transform: scale(1.03);
+}
+
+.gallery__badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    font-size: 0.8rem;
+}
+
+.gallery__fuel-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 0.8rem;
+}
+
+.gallery__thumbs {
+    display: flex;
+    gap: 8px;
+    padding: var(--space-md);
+    overflow-x: auto;
+}
+
+.gallery__thumb {
+    flex-shrink: 0;
+    width: 80px;
+    height: 60px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: border-color var(--transition-fast);
+    background: none;
+    padding: 0;
+}
+
+.gallery__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery__thumb--active {
+    border-color: var(--color-accent);
+}
+
+/* Specs */
+.specs-section {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-xl);
+    margin-bottom: var(--space-xl);
+}
+
+.specs-section__title {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-lg);
+}
+
+.specs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+}
+
+.spec-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+}
+
+.spec-item__icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.spec-item__label {
+    font-size: 0.72rem;
+    color: var(--color-text-muted);
+    margin-bottom: 2px;
+}
+
+.spec-item__value {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+/* Features */
+.features-section {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-xl);
+}
+
+.features-section__title {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-lg);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.feature-tag {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0.625rem var(--space-md);
+    background: var(--color-accent-light);
+    border-radius: var(--radius-md);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--color-accent-dark);
+}
+
+[data-theme="dark"] .feature-tag {
+    background: rgba(59, 130, 246, 0.1);
+    color: #93c5fd;
+}
+
+.feature-tag span {
+    color: var(--color-success);
+    font-weight: 900;
+}
+
+/* Price Card */
+.price-card {
+    border-radius: var(--radius-xl) !important;
+    margin-bottom: var(--space-lg);
+}
+
+.price-card__body {
+    padding: var(--space-xl);
+}
+
+.price-card__name {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.price-card__rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: var(--space-md);
+    font-size: 0.9rem;
+}
+
+.price-card__rating-val {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    margin-left: 4px;
+}
+
+.price-card__prices {
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-lg);
+    padding: var(--space-md);
+    display: flex;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-md);
+    flex-wrap: wrap;
+}
+
+.price-card__price-main {
+    flex: 1;
+    min-width: 140px;
+}
+
+.price-card__price-onroad {
+    flex: 1;
+    min-width: 140px;
+}
+
+.price-card__price-val {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--color-accent);
+    display: block;
+}
+
+.price-card__price-onroad span:first-child {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--color-text-secondary);
+    display: block;
+}
+
+.price-card__price-label {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    display: block;
+}
+
+.price-card__quick-specs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: var(--space-md);
+}
+
+.price-card__qs-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    color: var(--color-text-secondary);
+    padding: 0.4rem 0.6rem;
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-sm);
+}
+
+.price-card__kms {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-md);
+    padding: 0.5rem var(--space-md);
+    background: var(--color-warning-light);
+    border-radius: var(--radius-md);
+}
+
+.price-card__actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-sm);
+}
+
+/* Seller info */
+.seller-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-xl);
+    border-top: 1px solid var(--color-border);
+}
+
+.seller-info__avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-accent), #06b6d4);
+    color: white;
+    font-weight: 800;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.seller-info__name {
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-bottom: 3px;
+}
+
+.seller-info__location {
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    margin-bottom: 5px;
+}
+
+.seller-info__badge {
+    font-size: 0.7rem;
+}
+
+/* Similar */
+.similar-section {
+    margin-top: var(--space-2xl);
+}
+
+.similar-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-lg);
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .car-detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .car-detail-sidebar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-lg);
+    }
+
+    .specs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .similar-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .car-detail-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .specs-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .price-card__actions {
+        grid-template-columns: 1fr;
+    }
+
+    .similar-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .gallery__main {
+        height: 250px;
+    }
+
+    .specs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .similar-grid {
+        grid-template-columns: 1fr;
+    }
+}

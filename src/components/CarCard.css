@@ -1,0 +1,295 @@
+/* ============================================================
+   CAR CARD — Max Motors
+   ============================================================ */
+.car-card {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+}
+
+.car-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-5px);
+    border-color: var(--color-gold-light);
+}
+
+/* Image */
+.car-card__img-wrap {
+    position: relative;
+    aspect-ratio: 16/10;
+    overflow: hidden;
+    background: var(--color-bg-primary);
+}
+
+.car-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.car-card:hover .car-card__img {
+    transform: scale(1.05);
+}
+
+/* Top Badges */
+.car-card__badges-top {
+    position: absolute;
+    top: 0.6rem;
+    left: 0.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 2;
+}
+
+/* Compare Button */
+.car-card__compare-btn {
+    position: absolute;
+    bottom: 0.6rem;
+    right: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0.3rem 0.7rem;
+    border-radius: var(--radius-full);
+    background: rgba(13, 27, 42, 0.7);
+    color: white;
+    font-size: 0.72rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    backdrop-filter: blur(4px);
+}
+
+.car-card__compare-btn:hover {
+    background: var(--color-gold);
+    color: var(--color-navy);
+}
+
+.car-card__compare-btn.active {
+    background: var(--color-gold);
+    color: var(--color-navy);
+}
+
+.car-card__compare-icon {
+    font-weight: 900;
+    font-size: 0.9rem;
+}
+
+/* Wishlist */
+.car-card__wishlist {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: var(--color-text-muted);
+    transition: all var(--transition-fast);
+    backdrop-filter: blur(4px);
+}
+
+.car-card__wishlist:hover {
+    color: var(--color-cta);
+    transform: scale(1.15);
+}
+
+/* Body */
+.car-card__body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    flex: 1;
+}
+
+.car-card__brand {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-gold-dark);
+}
+
+.car-card__name {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Rating */
+.car-card__rating-row {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    flex-wrap: wrap;
+}
+
+.car-card__stars {
+    display: flex;
+    gap: 1px;
+}
+
+.star {
+    font-size: 0.85rem;
+}
+
+.star.filled {
+    color: var(--color-gold);
+}
+
+.star.half {
+    background: linear-gradient(90deg, var(--color-gold) 50%, var(--color-border) 50%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.star.empty {
+    color: var(--color-border);
+}
+
+.car-card__rating-val {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--color-gold-dark);
+}
+
+.car-card__reviews {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+}
+
+/* Price */
+.car-card__price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+.car-card__price {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--color-navy);
+}
+
+[data-theme="dark"] .car-card__price {
+    color: var(--color-gold);
+}
+
+.car-card__on-road {
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+/* Specs */
+.car-card__specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.5rem 0;
+    border-top: 1px solid var(--color-border-light);
+    border-bottom: 1px solid var(--color-border-light);
+}
+
+.car-card__spec {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 0.78rem;
+    color: var(--color-text-secondary);
+}
+
+.car-card__spec-icon {
+    font-size: 0.85rem;
+}
+
+/* Location */
+.car-card__location {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+}
+
+.car-card__year {
+    color: var(--color-text-muted);
+}
+
+/* Actions */
+.car-card__actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: auto;
+    padding-top: 0.5rem;
+}
+
+.car-card__cta {
+    flex: 1;
+    padding: 0.55rem 0.75rem !important;
+    font-size: 0.82rem !important;
+    border-radius: var(--radius-md) !important;
+}
+
+.car-card__cta-secondary {
+    flex: 1;
+    padding: 0.55rem 0.75rem !important;
+    font-size: 0.82rem !important;
+    border-radius: var(--radius-md) !important;
+}
+
+/* Compact variant */
+.car-card--compact .car-card__body {
+    padding: 0.75rem;
+    gap: 0.3rem;
+}
+
+.car-card--compact .car-card__name {
+    font-size: 0.9rem;
+}
+
+.car-card--compact .car-card__price {
+    font-size: 1rem;
+}
+
+.car-card--compact .car-card__specs {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .car-card__body {
+        padding: 0.75rem;
+    }
+
+    .car-card__actions {
+        flex-direction: column;
+    }
+
+    .car-card__cta-secondary {
+        display: none;
+    }
+}

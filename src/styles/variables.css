@@ -1,0 +1,123 @@
+/* ========================
+   MAX MOTORS — Design Tokens
+   ======================== */
+:root {
+  /* Brand Colors */
+  --color-gold: #D4A017;
+  --color-gold-light: #F0C040;
+  --color-gold-dark: #A67C00;
+  --color-navy: #0D1B2A;
+  --color-navy-light: #1A2E45;
+  --color-navy-mid: #162336;
+
+  /* Primary Palette */
+  --color-primary: #0D1B2A;
+  --color-primary-light: #1A2E45;
+  --color-accent: #D4A017;
+  --color-accent-light: #F0C040;
+  --color-accent-hover: #C49010;
+  --color-cta: #E63946;
+  --color-cta-hover: #C1121F;
+
+  /* Backgrounds */
+  --color-bg-primary: #F8F9FA;
+  --color-bg-secondary: #FFFFFF;
+  --color-bg-card: #FFFFFF;
+  --color-bg-dark: #0D1B2A;
+  --color-bg-dark-card: #162336;
+  --color-bg-hover: #F1F3F5;
+  --color-bg-accent-soft: #FFF8E7;
+
+  /* Text */
+  --color-text-primary: #0D1B2A;
+  --color-text-secondary: #374151;
+  --color-text-muted: #6B7280;
+  --color-text-light: #9CA3AF;
+  --color-text-on-dark: #FFFFFF;
+  --color-text-on-gold: #0D1B2A;
+
+  /* Borders */
+  --color-border: #E5E7EB;
+  --color-border-light: #F3F4F6;
+  --color-border-gold: #D4A017;
+  --color-border-focus: #D4A017;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.12), 0 4px 10px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 20px 50px rgba(0, 0, 0, 0.15);
+  --shadow-gold: 0 4px 20px rgba(212, 160, 23, 0.3);
+  --shadow-card: 0 2px 12px rgba(13, 27, 42, 0.08);
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* Border Radius */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-body: 'Inter', 'Roboto', sans-serif;
+  --font-display: 'Outfit', 'Inter', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+
+  /* Layout */
+  --navbar-height: 70px;
+  --top-bar-height: 36px;
+  --container-max: 1320px;
+  --sidebar-width: 280px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+  --transition-slow: 0.4s ease;
+
+  /* Z-index */
+  --z-dropdown: 200;
+  --z-navbar: 300;
+  --z-modal: 1000;
+  --z-toast: 1100;
+}
+
+/* Dark mode */
+[data-theme="dark"] {
+  --color-bg-primary: #0D1B2A;
+  --color-bg-secondary: #162336;
+  --color-bg-card: #1A2E45;
+  --color-bg-hover: #1E3450;
+  --color-bg-accent-soft: #1A2830;
+
+  --color-text-primary: #F9FAFB;
+  --color-text-secondary: #D1D5DB;
+  --color-text-muted: #9CA3AF;
+  --color-text-light: #6B7280;
+
+  --color-border: #2A3F58;
+  --color-border-light: #243347;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.35);
+}

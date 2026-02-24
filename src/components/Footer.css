@@ -1,0 +1,275 @@
+/* ============================================================
+   FOOTER — Max Motors
+   ============================================================ */
+.footer {
+    background: var(--color-navy);
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.footer__top {
+    padding: 4rem 0 2rem;
+}
+
+.footer__grid {
+    display: grid;
+    grid-template-columns: 2fr 1.2fr 1.2fr 1.2fr;
+    gap: 2.5rem;
+}
+
+/* Brand Column */
+.footer__col--brand {
+    max-width: 320px;
+}
+
+.footer__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.footer__logo-icon {
+    width: 46px;
+    height: 46px;
+    background: transparent;
+    border: 2.5px solid var(--color-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.footer__logo-icon .logo-mm {
+    color: var(--color-gold);
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 0.9rem;
+}
+
+.footer__logo-name {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 1.15rem;
+    color: white;
+    letter-spacing: 0.03em;
+}
+
+.footer__logo-name span {
+    color: var(--color-gold);
+}
+
+.footer__logo-tagline {
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.45);
+    margin-top: 2px;
+}
+
+.footer__brand-desc {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.55);
+    line-height: 1.65;
+    margin-bottom: 1.25rem;
+}
+
+.footer__address {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.25rem;
+}
+
+.footer__address-line {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.5;
+}
+
+.footer__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.footer__contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    transition: color var(--transition-fast);
+}
+
+.footer__contact-item:hover {
+    color: var(--color-gold-light);
+}
+
+.footer__contact-name {
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 500;
+}
+
+.footer__contact-phone {
+    color: var(--color-gold-light);
+    font-weight: 600;
+}
+
+/* Columns */
+.footer__col {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer__col-title {
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+}
+
+.footer__links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.footer__link {
+    font-size: 0.83rem;
+    color: rgba(255, 255, 255, 0.55);
+    transition: all var(--transition-fast);
+    padding: 0.1rem 0;
+}
+
+.footer__link:hover {
+    color: var(--color-gold-light);
+    padding-left: 0.4rem;
+}
+
+/* Divider */
+.footer__divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+/* Bottom */
+.footer__bottom {
+    padding: 1.25rem 0;
+}
+
+.footer__bottom-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.footer__copy {
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.footer__copy strong {
+    color: var(--color-gold-light);
+}
+
+.footer__badges {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.footer__badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.25rem 0.7rem;
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.footer__social {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.footer__social-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+}
+
+.footer__social-btn:hover {
+    background: var(--color-gold);
+    border-color: var(--color-gold);
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .footer__grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+    }
+
+    .footer__col--brand {
+        grid-column: 1 / -1;
+        max-width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+    }
+
+    .footer__brand-desc {
+        flex: 1;
+        min-width: 200px;
+    }
+
+    .footer__address {
+        flex: 1;
+        min-width: 200px;
+    }
+
+    .footer__contacts {
+        flex: 1;
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer__grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer__col--brand {
+        flex-direction: column;
+    }
+
+    .footer__bottom-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer__grid {
+        grid-template-columns: 1fr;
+    }
+}

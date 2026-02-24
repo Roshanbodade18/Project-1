@@ -1,0 +1,201 @@
+/* ============================================================
+   UPCOMING CARS PAGE — Max Motors
+   ============================================================ */
+.upcoming-hero {
+    background: linear-gradient(135deg, var(--color-navy) 0%, #1A2E45 100%);
+    padding: 3.5rem 0 2.5rem;
+}
+
+.upcoming-hero__content {
+    max-width: 650px;
+}
+
+.upcoming-hero__title {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 900;
+    color: white;
+    margin: 0.75rem 0 0.75rem;
+}
+
+.upcoming-hero__title span {
+    background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.upcoming-hero__sub {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.upcoming-page__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.upcoming-detail-card {
+    background: var(--color-bg-card);
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    transition: all var(--transition-base);
+    display: flex;
+    flex-direction: column;
+}
+
+.upcoming-detail-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-gold-light);
+}
+
+.upcoming-detail-card__img-wrap {
+    position: relative;
+    aspect-ratio: 16/10;
+    overflow: hidden;
+}
+
+.upcoming-detail-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.upcoming-detail-card:hover .upcoming-detail-card__img {
+    transform: scale(1.06);
+}
+
+.upcoming-detail-card__launch {
+    position: absolute;
+    bottom: 0.75rem;
+    left: 0.75rem;
+    background: rgba(13, 27, 42, 0.8);
+    color: var(--color-gold-light);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.3rem 0.75rem;
+    border-radius: var(--radius-full);
+    backdrop-filter: blur(4px);
+}
+
+.upcoming-detail-card__body {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.upcoming-detail-card__type {
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-gold-dark);
+}
+
+.upcoming-detail-card__name {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.25;
+}
+
+.upcoming-detail-card__brand {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+.upcoming-detail-card__specs {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--color-border-light);
+    border-bottom: 1px solid var(--color-border-light);
+    margin: 0.25rem 0;
+}
+
+.upcoming-spec {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.upcoming-spec__icon {
+    font-size: 0.9rem;
+    width: 20px;
+}
+
+.upcoming-spec__label {
+    font-size: 0.68rem;
+    color: var(--color-text-light);
+    font-weight: 500;
+}
+
+.upcoming-spec__val {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.upcoming-detail-card__alert {
+    margin-top: auto;
+    width: 100%;
+    justify-content: center;
+    font-size: 0.85rem !important;
+}
+
+/* CTA Banner */
+.upcoming-cta {
+    background: linear-gradient(135deg, var(--color-bg-accent-soft) 0%, #FFF3CD 100%);
+    border: 1.5px solid rgba(212, 160, 23, 0.2);
+    border-radius: var(--radius-2xl);
+    padding: 3rem;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+[data-theme="dark"] .upcoming-cta {
+    background: rgba(212, 160, 23, 0.06);
+}
+
+.upcoming-cta__title {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.upcoming-cta__sub {
+    color: var(--color-text-muted);
+    margin-bottom: 1.5rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 768px) {
+    .upcoming-page__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .upcoming-page__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .upcoming-cta {
+        padding: 1.5rem;
+    }
+}

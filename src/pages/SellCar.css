@@ -1,0 +1,297 @@
+.sell-page {
+    padding-top: calc(var(--navbar-height) + 2rem);
+    padding-bottom: 4rem;
+}
+
+.sell-header {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto var(--space-2xl);
+}
+
+/* Progress */
+.sell-progress {
+    max-width: 800px;
+    margin: 0 auto var(--space-2xl);
+}
+
+.sell-progress__bar {
+    height: 6px;
+    background: var(--color-border);
+    border-radius: var(--radius-full);
+    margin-bottom: var(--space-lg);
+    overflow: hidden;
+}
+
+.sell-progress__fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-accent), #06b6d4);
+    border-radius: var(--radius-full);
+    transition: width var(--transition-slow);
+}
+
+.sell-progress__steps {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sell-progress__step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.sell-progress__step-num {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--color-border);
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.875rem;
+    transition: all var(--transition-base);
+}
+
+.sell-progress__step--done .sell-progress__step-num {
+    background: var(--color-success);
+    color: white;
+}
+
+.sell-progress__step--active .sell-progress__step-num {
+    background: var(--color-accent);
+    color: white;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+}
+
+.sell-progress__step-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+}
+
+.sell-progress__step--active .sell-progress__step-label {
+    color: var(--color-accent);
+}
+
+/* Form */
+.sell-form {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.sell-form__section {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-2xl);
+    margin-bottom: var(--space-lg);
+}
+
+.sell-form__section-title {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.sell-form__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-md);
+}
+
+.sell-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sell-form__field label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.sell-form__error {
+    font-size: 0.75rem;
+    color: var(--color-danger);
+}
+
+/* Photo upload */
+.photo-upload {
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    gap: var(--space-lg);
+}
+
+.photo-upload__area {
+    border: 2px dashed var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-2xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: border-color var(--transition-fast);
+    cursor: pointer;
+}
+
+.photo-upload__area:hover {
+    border-color: var(--color-accent);
+}
+
+.photo-upload__icon {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+.photo-upload__text {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.photo-upload__hint {
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+}
+
+.photo-upload__tips {
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-lg);
+    padding: var(--space-md);
+}
+
+.photo-upload__tip-title {
+    font-weight: 700;
+    font-size: 0.875rem;
+    margin-bottom: 10px;
+}
+
+.photo-upload__tip {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    margin-bottom: 6px;
+}
+
+/* Price estimate */
+.price-estimate {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(6, 182, 212, 0.08));
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-xl);
+    padding: var(--space-xl);
+    text-align: center;
+    margin-top: var(--space-md);
+    animation: bounceIn 0.4s ease;
+}
+
+.price-estimate__label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    margin-bottom: 8px;
+}
+
+.price-estimate__value {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--color-accent);
+    margin-bottom: 8px;
+}
+
+.price-estimate__note {
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+}
+
+/* Review grid */
+.review-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: var(--space-lg);
+}
+
+.review-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem var(--space-md);
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+}
+
+.review-item__label {
+    color: var(--color-text-muted);
+}
+
+.review-item__value {
+    font-weight: 700;
+}
+
+.review-agree {
+    margin-top: var(--space-md);
+}
+
+/* Nav */
+.sell-form__nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: var(--space-lg);
+}
+
+/* Success */
+.sell-success {
+    max-width: 500px;
+    margin: 4rem auto;
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-3xl);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    animation: bounceIn 0.5s ease;
+}
+
+.sell-success__icon {
+    font-size: 5rem;
+}
+
+.sell-success__title {
+    font-size: 2rem;
+}
+
+.sell-success__text {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+}
+
+.sell-success__id {
+    padding: 0.5rem 1.5rem;
+    background: var(--color-accent-light);
+    color: var(--color-accent-dark);
+    border-radius: var(--radius-full);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .sell-form__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-upload {
+        grid-template-columns: 1fr;
+    }
+
+    .sell-progress__step-label {
+        display: none;
+    }
+}
